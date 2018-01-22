@@ -1,19 +1,19 @@
 # Stochastic Descent Algorithms
 
-The goal of this repository is to minimize a non-convex function
-$$
-\begin{equation}
-\min_{x} F(x),
-\end{equation}
-$$
-In order to attain a global minimum we add a noise to three different descent algorithms
+The goal of this repository is to minimize a non-convex function: 
+
+![f1]
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\min_{x}F(x),
+
+In order to attain a global minimum, we add a noise to three different descent algorithms
 
 Gradient Descent with noise:
-$$
-\begin{equation}
-X^{n+1} = X^n - \frac{1}{\gamma} \nabla_X F(X^n) \Delta t_n + \frac{\sigma_n}{\gamma} \Delta W^n\
-\end{equation}
-$$
+
+![f2]
+
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl={X^{n+1}=X^n-\frac{1}{\gamma}\nabla_X F(X^n)\Delta t_n + \frac{\sigma_n}{\gamma} \Delta W^n}
+
 Moment 1 (Langevin):
 $$
 \begin{equation}
